@@ -1,0 +1,41 @@
+agents:
+  osint:
+    enabled: true
+    interval_hours: 24
+    sources:
+      - github
+      - huggingface
+      - paperswithcode
+      - arxiv
+    max_projects_per_run: 50
+
+  ttaa:
+    enabled: true
+    interval_hours: 24
+    sources:
+      - github
+      - arxiv
+      - v2ex
+      - juejin
+    trend_window_days: 30
+
+  aiia:
+    enabled: true
+    interval_hours: 24
+    sources:
+      - 36kr
+      - huxiu
+      - ithome
+      - zhihu
+      - bilibili
+
+  ksa:
+    enabled: true
+    daily_brief: true
+    weekly_report: true
+
+scheduler:
+  daily_hour: 0
+  daily_minute: 0
+  weekly_day: 6
+  hourly_interval_minutes: 60
